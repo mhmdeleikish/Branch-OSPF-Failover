@@ -1,0 +1,9 @@
+test_backup (test_lab.RoutingTests.test_backup) ... ok
+test_cost_change (test_lab.RoutingTests.test_cost_change) ... ok
+test_direct (test_lab.RoutingTests.test_direct) ... ok
+test_isolation (test_lab.RoutingTests.test_isolation) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

@@ -1,0 +1,14 @@
+graph G {
+    graph [bgcolor="#f3f6fa", pad=0.4, nodesep=0.38, ranksep=0.64, dpi=150]
+    node [shape=box, style="rounded,filled", fillcolor="#153752", color="#153752", fontcolor=white, fontname="DejaVu Sans Bold", fontsize=11, margin="0.22,0.14"]
+    edge [color="#688099", penwidth=2, fontname="DejaVu Sans", fontsize=10, fontcolor="#193950"]
+
+    a [label="R1  ·  Amman\nLAN   10.1.0.0/24"]
+    b [label="R2  ·  Irbid\nLAN   10.2.0.0/24"]
+    c [label="R3  ·  Zarqa\nLAN   10.3.0.0/24"]
+    {rank=same; a; b}
+    a -- b [label="10.0.12.0/30   ·   cost 10",color="#05846e",penwidth=4]
+    a -- c [label="10.0.13.0/30   ·   cost 20",style=dashed]
+    b -- c [label="10.0.23.0/30   ·   cost 20",style=dashed]
+
+}
